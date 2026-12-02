@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420" role="img" aria-label="KGB Record">
+<defs>
+<linearGradient id="red" x1="0.15" y1="0" x2="0.85" y2="1"><stop offset="0" stop-color="#FF4A3D"/><stop offset=".5" stop-color="#DB0310"/><stop offset="1" stop-color="#7A0009"/></linearGradient>
+<radialGradient id="halo" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#DB0310" stop-opacity=".55"/><stop offset="1" stop-color="#DB0310" stop-opacity="0"/></radialGradient>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0E1017"/><stop offset="1" stop-color="#07080C"/></linearGradient>
+<linearGradient id="sweep" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<linearGradient id="rule" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#DB0310" stop-opacity="0"/><stop offset=".5" stop-color="#DB0310"/><stop offset="1" stop-color="#DB0310" stop-opacity="0"/></linearGradient>
+<clipPath id="logoClip"><path d="M6.00 81.81 L150.20 186.09 L113.09 84.22 L205.52 18.09 L109.47 18.09 L91.26 33.97 L154.93 33.97 L111.63 65.09 L72.38 65.09 L55.37 80.96 L94.13 80.96 L115.37 140.91 L31.59 79.55 L90.68 20.47 L82.23 6.00 Z"/></clipPath>
+<pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#fff" stroke-opacity=".035"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity=".28"/></pattern>
+<filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="14"/></filter>
+<style>
+.t{font-family:'SF Pro Display','Helvetica Neue',Arial,sans-serif}
+.m{font-family:'SF Mono','JetBrains Mono',Menlo,Consolas,monospace}
+.halo{animation:pulse 4.5s ease-in-out infinite;transform-origin:640px 210px;transform-box:view-box}
+.sw{animation:sweep 5.5s cubic-bezier(.65,0,.35,1) infinite}
+.mark{animation:rise 1.1s cubic-bezier(.16,1,.3,1) both}
+.line{stroke-dasharray:1400;stroke-dashoffset:1400;animation:draw 2.4s .2s cubic-bezier(.65,0,.35,1) forwards}
+.fade{animation:fade 1.2s .8s both}
+.blink{animation:blink 1.1s steps(2) infinite}
+@keyframes pulse{0%,100%{opacity:.55;transform:scale(.94)}50%{opacity:1;transform:scale(1.06)}}
+@keyframes sweep{0%{transform:translateX(-120px)}55%,100%{transform:translateX(260px)}}
+@keyframes rise{from{opacity:0;transform:translateY(14px) scale(.96)}to{opacity:1;transform:none}}
+@keyframes draw{to{stroke-dashoffset:0}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes blink{50%{opacity:0}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.line{stroke-dashoffset:0}}
+</style>
+</defs>
+<rect width="1280" height="420" fill="url(#bg)"/>
+<rect width="1280" height="420" fill="url(#grid)"/>
+<ellipse class="halo" cx="640" cy="210" rx="360" ry="190" fill="url(#halo)"/>
+<g stroke="#DB0310" stroke-opacity=".55" stroke-width="2" fill="none">
+<path d="M28 60V28H60"/><path d="M1252 60V28H1220"/><path d="M28 360V392H60"/><path d="M1252 360V392H1220"/></g>
+<g class="m" font-size="12" fill="#8A8F9C" letter-spacing="3">
+<text x="76" y="38">KGB//RECORD</text>
+<text x="1204" y="38" text-anchor="end">VN · 2025</text>
+<text x="76" y="396">ARTISTS &amp; CREATORS</text>
+<text x="1204" y="396" text-anchor="end">CODE × MELODY</text></g>
+<g transform="translate(535 118) scale(.52)"><g class="mark">
+<path d="M6.00 81.81 L150.20 186.09 L113.09 84.22 L205.52 18.09 L109.47 18.09 L91.26 33.97 L154.93 33.97 L111.63 65.09 L72.38 65.09 L55.37 80.96 L94.13 80.96 L115.37 140.91 L31.59 79.55 L90.68 20.47 L82.23 6.00 Z" fill="#DB0310" filter="url(#blur)" opacity=".7" transform="translate(0 0)"/>
+<path d="M6.00 81.81 L150.20 186.09 L113.09 84.22 L205.52 18.09 L109.47 18.09 L91.26 33.97 L154.93 33.97 L111.63 65.09 L72.38 65.09 L55.37 80.96 L94.13 80.96 L115.37 140.91 L31.59 79.55 L90.68 20.47 L82.23 6.00 Z" fill="url(#red)" stroke-linejoin="miter" stroke-miterlimit="20"/>
+<g clip-path="url(#logoClip)"><g transform="skewX(-20)"><rect class="sw" x="0" y="-10" width="110" height="210" fill="url(#sweep)"/></g></g>
+</g></g>
+<g transform="translate(535 118) scale(.52)"><g class="mark"><path class="line" d="M6.00 81.81 L150.20 186.09 L113.09 84.22 L205.52 18.09 L109.47 18.09 L91.26 33.97 L154.93 33.97 L111.63 65.09 L72.38 65.09 L55.37 80.96 L94.13 80.96 L115.37 140.91 L31.59 79.55 L90.68 20.47 L82.23 6.00 Z" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="1.2" pathLength="1400"/></g></g>
+<g class="fade" text-anchor="middle">
+<text class="t" x="640" y="290" font-size="64" font-weight="800" fill="#F5F1EA" letter-spacing="14">KGB RECORD</text>
+<rect x="340" y="312" width="600" height="2" fill="url(#rule)"/>
+<text class="m" x="640" y="346" font-size="17" fill="#B9BDC8" letter-spacing="6">WHERE CODE MEETS MELODY<tspan class="blink" fill="#DB0310"> _</tspan></text></g>
+<rect width="1280" height="420" fill="url(#scan)"/>
+</svg>
