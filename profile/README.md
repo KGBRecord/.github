@@ -9,23 +9,32 @@
 <br>
 
 <a href="https://github.com/KGBRecord"><img src="https://img.shields.io/badge/KGB_RECORD-DB0310?style=for-the-badge&labelColor=0E1017" alt="KGB Record"></a>
-<a href="https://decima.kgb-record.cloud/"><img src="https://img.shields.io/badge/DECIMA-live-DB0310?style=for-the-badge&labelColor=0E1017" alt="Decima"></a>
-<a href="https://skada.kgb-record.cloud/"><img src="https://img.shields.io/badge/SKADA_OS-test_build-DB0310?style=for-the-badge&labelColor=0E1017" alt="SKADA OS"></a>
 <a href="mailto:syhanhcbq@gmail.com"><img src="https://img.shields.io/badge/CONTACT-Gmail-DB0310?style=for-the-badge&labelColor=0E1017&logo=gmail&logoColor=white" alt="Contact"></a>
 
 </div>
 
 <img src="divider.svg" alt="" width="100%">
 
-## // Now playing
+## // Tech stack
 
-| Track | What it is | Status |
-|---|---|---|
-| **[Decima](https://github.com/KGBRecord/decima)** | Browser extension for Chrome, Edge, Firefox and Safari. Sends many files to the active Discord channel, 10 per message, and saves stories from Instagram, Facebook and WhatsApp Web. | [Live](https://decima.kgb-record.cloud/) |
-| **[SKADA OS](https://github.com/KGBRecord/SKADA_OS)** | Free, ad-free, open-source launcher for the Android screen in your car. A fork of StradaOS, rebranded and under active change. | Test build, not yet tried on a real head unit |
-| **[hermes-project-fix](https://github.com/KGBRecord/hermes-project-fix)** | Assigns Hermes sessions to the correct Project: backup, apply, verify, all through a Makefile. | Public |
-| **[crw4a](https://github.com/KGBRecord/crw4a)** | A basic crawler page built on top of Crawl4AI, so nobody retypes curl commands. | Public |
-| **[shell-core](https://github.com/KGBRecord/shell-core)** | A LibRetro core that runs shell scripts through a fake gaming interface. | Public |
+<p align="center">
+<img src="https://img.shields.io/badge/TypeScript-DB0310?style=for-the-badge&logo=typescript&logoColor=white&labelColor=0E1017" alt="TypeScript">
+<img src="https://img.shields.io/badge/Python-DB0310?style=for-the-badge&logo=python&logoColor=white&labelColor=0E1017" alt="Python">
+<img src="https://img.shields.io/badge/Java-DB0310?style=for-the-badge&logo=openjdk&logoColor=white&labelColor=0E1017" alt="Java">
+<img src="https://img.shields.io/badge/C%23-DB0310?style=for-the-badge&logo=csharp&logoColor=white&labelColor=0E1017" alt="C#">
+<img src="https://img.shields.io/badge/C-DB0310?style=for-the-badge&logo=c&logoColor=white&labelColor=0E1017" alt="C">
+<img src="https://img.shields.io/badge/Shell-DB0310?style=for-the-badge&logo=gnubash&logoColor=white&labelColor=0E1017" alt="Shell">
+<img src="https://img.shields.io/badge/HTML-DB0310?style=for-the-badge&logo=html5&logoColor=white&labelColor=0E1017" alt="HTML">
+</p>
+
+<img src="divider.svg" alt="" width="100%">
+
+## // Domains
+
+| Domain | Purpose |
+|---|---|
+| [`decima.kgb-record.cloud`](https://decima.kgb-record.cloud/) | Decima |
+| [`skada.kgb-record.cloud`](https://skada.kgb-record.cloud/) | SKADA OS |
 
 <img src="divider.svg" alt="" width="100%">
 
